@@ -6,6 +6,7 @@ body {
     font-family: "Alice", serif;
     font-weight: 400;
     color: #291B1A;
+    line-height: 150%;
 }
 
 #page {
@@ -16,6 +17,33 @@ body {
     align-items: center;
     padding: 24px;
     border-radius: 24px;
-    margin-bottom: 120px;
+    margin-bottom: 28px;
     margin-top: 30px;
+}
+
+h1 h2 {
+    margin-top: 24px;
+    margin-bottom: 4px;
+}
+
+#about p + p {
+    margin-top: 12px;
+}
+
+section + section {
+    margin-top: 24px;
+}
+
+ul {
+    padding-left: 44px;
+}
+
+footer {
+    text-align: center;
+    color: #F0E8C2;
+    padding-bottom: 50px;
+}
+
+footer img {
+    vertical-align: middle;
 }
